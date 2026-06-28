@@ -124,18 +124,6 @@ dbt test
 dbt docs generate && dbt docs serve  # lineage graph at localhost:8080
 ```
 
----
-
-## Docs
-
-- [ADR.md](./ADR.md) — architecture decision records
-- [docs/terraform_commands.md](./docs/terraform_commands.md) — all Terraform commands with examples
-- [docs/medium_article.md](./docs/medium_article.md) — write-up for publication
-- [docs/project_narrative.md](./docs/project_narrative.md) — how to present the project
-- [docs/interview_revision_guide.md](./docs/interview_revision_guide.md) — revision guide
-
----
-
 ## Clean up
 
 ```bash
